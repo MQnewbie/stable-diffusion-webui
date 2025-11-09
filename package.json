@@ -1,11 +1,25 @@
 {
-  "name": "stable-diffusion-webui",
-  "version": "0.0.0",
-  "devDependencies": {
-    "eslint": "^8.40.0"
-  },
+  "name": "messenger-bot",
+  "version": "1.0.0",
+  "description": "A complete Messenger bot using @dongdev/fca-unofficial, similar to Mirai v2",
+  "main": "dist/index.js",
   "scripts": {
-    "lint": "eslint .",
-    "fix": "eslint --fix ."
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "lint": "eslint src/**/*.ts",
+    "fix": "eslint --fix src/**/*.ts"
+  },
+  "keywords": ["messenger", "bot", "fca-unofficial", "mirai"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "eslint": "^8.40.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@dongdev/fca-unofficial": "^1.0.0"
   }
 }
